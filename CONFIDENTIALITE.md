@@ -1,6 +1,6 @@
 # Politique de confidentialité — ÆQUO RH
 
-*Mise à jour le 19/11/2026. Éditeur : Léo SOTIN — sotin.logiciels@gmail.com*
+*Mise à jour le 03/12/2026. Éditeur : Léo SOTIN — sotin.logiciels@gmail.com*
 
 ## Vos données restent chez vous
 
@@ -59,8 +59,10 @@ leur usage. L’éditeur n’y a jamais accès.
 ## Les seules connexions à Internet
 
 - **Mises à jour.** Installé depuis le Microsoft Store, ÆQUO est mis à jour par le Store, comme toute
-  application du Store. Installé avec l’installateur classique, ÆQUO lit à l’ouverture le numéro de la dernière
-  version publiée : rien n’est envoyé, sinon ce qu’envoie toute visite d’un site (votre adresse IP).
+  application du Store ; à l’ouverture, il demande seulement au Store, par Windows, si une nouvelle version
+  l’attend, pour vous proposer de l’installer sans attendre. Installé avec l’installateur classique, ÆQUO lit à
+  l’ouverture le numéro de la dernière version publiée. Dans les deux cas, rien n’est envoyé, sinon ce
+  qu’envoie toute visite d’un site (votre adresse IP).
 - **Conditions d’utilisation.** À l’ouverture, ÆQUO lit aussi sur le site de l’éditeur (GitHub) une éventuelle
   annonce de passage à une utilisation payante, prévue par sa licence. Là encore, rien n’est envoyé, et une
   clé de licence se vérifie sur l’ordinateur, sans connexion.
